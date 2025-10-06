@@ -1,0 +1,15 @@
+D:\Programação\Desafio de Codigo\sinistroapp\bin\Debug\net9.0\sinistroapp.exe
+D:\Programação\Desafio de Codigo\sinistroapp\bin\Debug\net9.0\sinistroapp.deps.json
+D:\Programação\Desafio de Codigo\sinistroapp\bin\Debug\net9.0\sinistroapp.runtimeconfig.json
+D:\Programação\Desafio de Codigo\sinistroapp\bin\Debug\net9.0\sinistroapp.dll
+D:\Programação\Desafio de Codigo\sinistroapp\bin\Debug\net9.0\sinistroapp.pdb
+D:\Programação\Desafio de Codigo\sinistroapp\obj\Debug\net9.0\sinistroapp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programação\Desafio de Codigo\sinistroapp\obj\Debug\net9.0\sinistroapp.AssemblyInfoInputs.cache
+D:\Programação\Desafio de Codigo\sinistroapp\obj\Debug\net9.0\sinistroapp.AssemblyInfo.cs
+D:\Programação\Desafio de Codigo\sinistroapp\obj\Debug\net9.0\sinistroapp.csproj.CoreCompileInputs.cache
+D:\Programação\Desafio de Codigo\sinistroapp\obj\Debug\net9.0\sinistroapp.sourcelink.json
+D:\Programação\Desafio de Codigo\sinistroapp\obj\Debug\net9.0\sinistroapp.dll
+D:\Programação\Desafio de Codigo\sinistroapp\obj\Debug\net9.0\refint\sinistroapp.dll
+D:\Programação\Desafio de Codigo\sinistroapp\obj\Debug\net9.0\sinistroapp.pdb
+D:\Programação\Desafio de Codigo\sinistroapp\obj\Debug\net9.0\sinistroapp.genruntimeconfig.cache
+D:\Programação\Desafio de Codigo\sinistroapp\obj\Debug\net9.0\ref\sinistroapp.dll
